@@ -10,7 +10,7 @@ class LoginScreen extends StatelessWidget {
   final TextEditingController password = TextEditingController();
 
   final String adminEmail = 'admin@gmail.com';
-  // final String providerEmail = 'provider@gmail.com';
+ final String providerEmail = 'provider@gmail.com';
 
   final String myPassword = '12345678';
 
@@ -141,17 +141,17 @@ class LoginScreen extends StatelessWidget {
 
                         }
 
-                        // else if (email.text == providerEmail &&
-                        //     password.text == myPassword) {
-                        //
-                        //   ScaffoldMessenger.of(context).showSnackBar(
-                        //     const SnackBar(
-                        //       content: Text('Login succesfull'),
-                        //       backgroundColor: Colors.redAccent,
-                        //     ),
-                        //   );
-                        //
-                        // }
+                         else if (email.text == providerEmail &&
+                            password.text == myPassword) {
+                        
+                          ScaffoldMessenger.of(context).showSnackBar(
+                           const SnackBar(
+                              content: Text('Login succesfull'),
+                               backgroundColor: Colors.redAccent,
+                             ),
+                          );
+                        Get.toNamed(AppRoutes.providerDashboard);
+                         }
 
                         else {
                           ScaffoldMessenger.of(context).showSnackBar(
@@ -159,6 +159,7 @@ class LoginScreen extends StatelessWidget {
                               content: Text('invalid email and password'),
                             ),
                           );
+                          
                         }
                       },
                       style:AppTheme.buttonStyle,

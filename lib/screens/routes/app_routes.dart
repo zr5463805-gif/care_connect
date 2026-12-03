@@ -1,15 +1,15 @@
 import 'package:care_connect/screens/admins/admin_dashboard.dart';
 import 'package:care_connect/screens/authentication/login.dart';
 import 'package:care_connect/screens/authentication/register.dart';
-//import 'package:care_connect/screens/provider/providerDashboard.dart';
+import 'package:care_connect/screens/provider/providerdashboard.dart';
 import 'package:get/get.dart';
 import 'Package:care_connect/screens/routes/app_routes.dart';
 
 class AppRoutes {
   static const Login = '/Login';
   static const Register='/Register';
-  //static const dashboard='/providerDashboard';
- static const admindashboard='/adminDashboard';
+  static const providerDashboard='/ProviderDashboard';
+ static const admindashboard='/AdminDashboard';
    static final pages =[
     GetPage(
       name: Login,
@@ -24,10 +24,10 @@ GetPage(
        name : admindashboard,
        page: ()=>adminDashboard(),
       ),
-    // GetPage( 
-      // name : dashboard,
-      // page: ()=> ProviderDashboard(),
-    // ),
+     GetPage( 
+       name : providerDashboard,
+       page: ()=>ProviderDashboard(),
+     ),
    ];
 
   
