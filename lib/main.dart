@@ -1,7 +1,6 @@
 import 'package:care_connect/screens/routes/app_routes.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:get/get.dart';
-import 'package:material_ui/material_ui.dart';
 
 void main() { 
   runApp(const MyApp());

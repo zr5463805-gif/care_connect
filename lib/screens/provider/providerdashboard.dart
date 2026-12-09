@@ -1,5 +1,4 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:care_connect/screens/routes/app_routes.dart';
 
 class ProviderDashboard extends StatelessWidget {
   const ProviderDashboard({super.key});
