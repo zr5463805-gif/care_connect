@@ -6,7 +6,7 @@ class ProviderDashboard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
+    return Scaffold( 
       backgroundColor: const Color(0xffF0F9F6),
 
       // AppBar
@@ -28,8 +28,8 @@ class ProviderDashboard extends StatelessWidget {
             Container(
               width: double.infinity,
               padding: const EdgeInsets.only(
-                top: 60,
-                bottom: 25,
+                top: 30,
+                bottom: 15,
               ),
               decoration: const BoxDecoration(
                 color: Color(0xff16A085),
@@ -84,40 +84,16 @@ class ProviderDashboard extends StatelessWidget {
             const SizedBox(height: 10),
 
             // Drawer Items
-
             ListTile(
               leading: const Icon(
                 Icons.home,
                 color: Color(0xff16A085),
               ),
-              title: const Text('Dashboard'),
+              title: const Text('Home'),
               onTap: () {
                 Navigator.pop(context);
               },
             ),
-
-            ListTile(
-              leading: const Icon(
-                Icons.calendar_month,
-                color: Color(0xff16A085),
-              ),
-              title: const Text('Bookings'),
-              onTap: () {
-                Navigator.pop(context);
-              },
-            ),
-
-            ListTile(
-              leading: const Icon(
-                Icons.history,
-                color: Color(0xff16A085),
-              ),
-              title: const Text('Booking History'),
-              onTap: () {
-                Navigator.pop(context);
-              },
-            ),
-
             ListTile(
               leading: const Icon(
                 Icons.person,
@@ -131,6 +107,59 @@ class ProviderDashboard extends StatelessWidget {
 
             ListTile(
               leading: const Icon(
+                Icons.medical_services,
+                color: Color(0xff16A085),
+              ),
+              title: const Text('My Services'),
+              onTap: () {
+                Navigator.pop(context);
+              },
+            ),
+
+            ListTile(
+              leading: const Icon(
+                Icons.request_page,
+                color: Color(0xff16A085),
+              ),
+              title: const Text('Booking Requests'),
+              onTap: () {
+                Navigator.pop(context);
+              },
+            ),
+
+            ListTile(
+              leading: const Icon(
+                Icons.calendar_month,
+                color: Color(0xff16A085),
+              ),
+              title: const Text('My Bookings'),
+              onTap: () {
+                Navigator.pop(context);
+              },
+            ),
+
+            ListTile(
+              leading: const Icon(
+                Icons.feedback,
+                color: Color(0xff16A085),
+              ),
+              title: const Text('Complaints & Feedback'),
+              onTap: () {
+                Navigator.pop(context);
+              },
+            ),
+             ListTile(
+              leading: const Icon(
+                Icons.notifications,
+                color: Color(0xff16A085),
+              ),
+              title: const Text('Notifications'),
+              onTap: () {
+                Navigator.pop(context);
+              },
+            ),
+             ListTile(
+              leading: const Icon(
                 Icons.settings,
                 color: Color(0xff16A085),
               ),
@@ -139,6 +168,7 @@ class ProviderDashboard extends StatelessWidget {
                 Navigator.pop(context);
               },
             ),
+            
 
             
 
