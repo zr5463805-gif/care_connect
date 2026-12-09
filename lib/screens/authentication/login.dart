@@ -5,12 +5,12 @@ import '../routes/app_routes.dart';
 import '../../core/utilies/theme.dart';
 class LoginScreen extends StatelessWidget {
   LoginScreen({super.key});
-
+  
   final TextEditingController email = TextEditingController();
   final TextEditingController password = TextEditingController();
-
+  final String userEmail = 'user@gmail.com';
   final String adminEmail = 'admin@gmail.com';
- final String providerEmail = 'provider@gmail.com';
+  final String providerEmail = 'provider@gmail.com';
 
   final String myPassword = '12345678';
 
@@ -152,6 +152,18 @@ class LoginScreen extends StatelessWidget {
                           );
                         Get.toNamed(AppRoutes.providerDashboard);
                          }
+                         else if (email.text == userEmail &&
+                            password.text == myPassword) {
+                        
+                          ScaffoldMessenger.of(context).showSnackBar(
+                           const SnackBar(
+                              content: Text('Login succesfull'),
+                               backgroundColor: Colors.redAccent,
+                             ),
+                          );
+                        Get.toNamed(AppRoutes.userdashboard);
+                         }
+
 
                         else {
                           ScaffoldMessenger.of(context).showSnackBar(

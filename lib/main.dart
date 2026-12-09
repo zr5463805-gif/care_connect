@@ -1,6 +1,5 @@
 import 'package:care_connect/screens/routes/app_routes.dart';
-import 'package:flutter/material.dart';
-
+import 'package:material_ui/material_ui.dart';
 import 'package:get/get.dart';
 
 void main() { 
@@ -14,6 +13,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return GetMaterialApp(
       debugShowCheckedModeBanner: false,
+      localizationsDelegates: GlobalMaterialLocalizations.delegates,
       initialRoute: AppRoutes.Login,
       getPages:AppRoutes.pages ,
       
