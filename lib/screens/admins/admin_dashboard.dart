@@ -87,7 +87,37 @@ class adminDashboard extends StatelessWidget {
               title: const Text("Logout"),
               onTap: () {},
             ),
-
+         ListTile(
+              leading: const Icon(Icons.logout, color: Colors.red),
+              title: const Text("Provider Documents"),
+              onTap: () {},
+            ),
+         ListTile(
+              leading: const Icon(Icons.logout, color: Colors.red),
+              title: const Text("Manage Accounts"),
+              onTap: () {},
+            ),
+         ListTile(
+              leading: const Icon(Icons.logout, color: Colors.red),
+              title: const Text("Manage bookings"),
+              onTap: () {},
+            ),
+         ListTile(
+              leading: const Icon(Icons.logout, color: Colors.red),
+              title: const Text("Complaints"),
+              onTap: () {},
+            ),
+        
+          ListTile(
+              leading: const Icon(Icons.logout, color: Colors.red),
+              title: const Text("Block providers"),
+              onTap: () {},
+            ),
+         ListTile(
+              leading: const Icon(Icons.logout, color: Colors.red),
+              title: const Text("System Management"),
+              onTap: () {},
+            ),
             const SizedBox(height: 20),
           ],
         ),
