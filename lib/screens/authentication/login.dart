@@ -126,67 +126,62 @@ class LoginScreen extends StatelessWidget {
                     width: double.infinity,
                     height: 40,
                     child: ElevatedButton(
-                      onPressed: () {
-                        if (email.text == adminEmail &&
-                            password.text == myPassword) {
+  onPressed: () {
+    if (email.text == adminEmail &&
+        password.text == myPassword) {
 
-                          ScaffoldMessenger.of(context).showSnackBar(
-                            const SnackBar(
-                              content: Text('Login succesfull'),
-                              backgroundColor: Colors.redAccent,
-                            ),
-                          );
+      Get.snackbar(
+        'Success',
+        'Admin login successful',
+        backgroundColor: Colors.green,
+        colorText: Colors.white,
+      );
 
-                          Get.toNamed(AppRoutes.admindashboard);
+      Get.toNamed(AppRoutes.admindashboard);
 
-                        }
+    } else if (email.text == providerEmail &&
+        password.text == myPassword) {
 
-                         else if (email.text == providerEmail &&
-                            password.text == myPassword) {
-                        
-                          ScaffoldMessenger.of(context).showSnackBar(
-                           const SnackBar(
-                              content: Text('Login succesfull'),
-                               backgroundColor: Colors.redAccent,
-                             ),
-                          );
-                        Get.toNamed(AppRoutes.providerDashboard);
-                         }
-                         else if (email.text == userEmail &&
-                            password.text == myPassword) {
-                        
-                          ScaffoldMessenger.of(context).showSnackBar(
-                           const SnackBar(
-                              content: Text('Login succesfull'),
-                               backgroundColor: Colors.redAccent,
-                             ),
-                          );
-                        Get.toNamed(AppRoutes.userdashboard);
-                         }
+      Get.snackbar(
+        'Success',
+        'Provider login successful',
+        backgroundColor: Colors.green,
+        colorText: Colors.white,
+      );
 
+      Get.toNamed(AppRoutes.providerDashboard);
 
-                        else {
-                          ScaffoldMessenger.of(context).showSnackBar(
-                            const SnackBar(
-                              content: Text('invalid email and password'),
-                            ),
-                          );
-                          
-                        }
-                      },
-                      style:AppTheme.buttonStyle,
-                       
+    } else if (email.text == userEmail &&
+        password.text == myPassword) {
 
-                      
+      Get.snackbar(
+        'Success',
+        'User login successful',
+        backgroundColor: Colors.green,
+        colorText: Colors.white,
+      );
 
-                      child: const Text(
-                        'Log in',
-                        style: TextStyle(
-                          fontSize: 20,
-                          fontWeight: FontWeight.bold,
-                        ),
-                      ),
-                    ),
+      Get.toNamed(AppRoutes.userdashboard);
+
+    } else {
+
+      Get.snackbar(
+        'Login Failed',
+        'Invalid email and password',
+        backgroundColor: Colors.red,
+        colorText: Colors.white,
+      );
+    }
+  },
+  style: AppTheme.buttonStyle,
+  child: const Text(
+    'Log in',
+    style: TextStyle(
+      fontSize: 20,
+      fontWeight: FontWeight.bold,
+    ),
+  ),
+),
                   ),
 
                   const SizedBox(height: 25),
